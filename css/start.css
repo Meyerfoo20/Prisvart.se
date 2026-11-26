@@ -1,5 +1,5 @@
 /* ======================================================================
-   Prisvärt · startsidan
+   Bonvero · startsidan
    Samma formspråk som Wimo: Manrope i rubriker, Inter i text, varm
    off-white, svarta pillerknappar, tunna varma kanter och kort som
    färgkodas efter kategori, precis som posttyperna på Wimos tavla.
@@ -20,7 +20,7 @@
   --accent-pop: #38bdf8;
   --pop-ring: 0 0 0 3px rgba(56, 189, 248, .28);
   --dark: #121517;
-  --green: #0b4a2f;          /* Prisvärts egen grön, från loggan */
+  --green: #04391d;          /* Bonveros egen grön, från loggan */
   --green-fyll: #e3efe8;
   --varning: #8a5b12;
   --varning-fyll: #fbf3e3;
@@ -91,7 +91,7 @@ button, input, select { font: inherit; color: inherit; }
 }
 .hdr { display: flex; align-items: center; gap: 22px; height: 68px; }
 .brand { flex: none; display: block; }
-.logo { display: block; height: 30px; width: auto; }
+.logo { display: block; height: 36px; width: auto; }
 .search {
   flex: 1; max-width: 480px; display: flex; align-items: center; gap: 10px;
   background: var(--bg-card); border: 1px solid var(--border-color); border-radius: 999px; padding: 0 16px; height: 42px;
@@ -121,7 +121,7 @@ button, input, select { font: inherit; color: inherit; }
 @media (max-width: 760px) {
   :root { --hdr: 112px; }
   .hdr { flex-wrap: wrap; height: auto; gap: 10px 12px; padding-block: 10px; }
-  .logo { height: 26px; }
+  .logo { height: 31px; }
   .search { order: 3; flex-basis: 100%; max-width: none; }
   .acct span, .listbtn .lbl { display: none; }
   .listbtn { padding: 7px 8px 7px 12px; }
@@ -442,7 +442,7 @@ button, input, select { font: inherit; color: inherit; }
 .footer { background: #111315; color: #aab3ae; padding: 52px 0 32px; }
 .footer .wrap { display: grid; grid-template-columns: 2fr 1fr 1fr; gap: 32px; }
 @media (max-width: 760px) { .footer .wrap { grid-template-columns: 1fr 1fr; } .footer .wrap > :first-child { grid-column: 1 / -1; } }
-.footer .logo { height: 38px; }
+.footer .logo { height: 42px; }
 .footer h4 { color: #fff; font-size: 14px; margin-bottom: 10px; }
 .footer ul { list-style: none; padding: 0; margin: 0; display: grid; gap: 6px; }
 .footer a { text-decoration: none; }
